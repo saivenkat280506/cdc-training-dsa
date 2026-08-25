@@ -1,0 +1,13 @@
+s = []
+s.append("a")
+s.append(10)
+s.append(20.5)
+s.append("b")
+print(s)
+print('top:',s[-1])
+print('size:',len(s))
+print(s.pop())
+print(s.pop())
+print(s.pop())
+print('isempty:',len(s)==0)
+print(s)
